@@ -29,7 +29,8 @@ Function prompt {
 function Update-Profile {
   # Update function borrowed from https://github.com/PantiesIsStoopid/PowerShell 
     try {
-      $url = "https://raw.githubusercontent.com/Houndtech/TMShares/refs/heads/main/Microsoft.PowerShell_profile.ps1"
+    # UPDATE THIS TO YOUR URL ! #
+      $url = "https://raw.githubusercontent.com/USERNAME/refs/heads/main/Microsoft.PowerShell_profile.ps1"
       $oldhash = Get-FileHash $PROFILE
       Invoke-RestMethod $url -OutFile "$env:temp/Microsoft.PowerShell_profile.ps1"
       $newhash = Get-FileHash "$env:temp/Microsoft.PowerShell_profile.ps1"
